@@ -1,25 +1,19 @@
 # Hola, soy José Siavichay 👋
 
-### Desarrollador en formación | Java · Spring Boot | Frontend con React y TypeScript
+### Desarrollador backend en formación | Java · Spring Boot | React · TypeScript
 
-🎓 Estudiante de Ingeniería en Software, Universidad Católica de Cuenca  
+🎓 Estudiante de Ingeniería en Software en la Universidad Católica de Cuenca  
 📍 Cuenca, Ecuador 🇪🇨  
-💼 Busco mi primera oportunidad en un puesto remoto junior
+💼 Busco mi primera oportunidad como desarrollador backend o full stack junior, de preferencia remota
 
 ---
 
 ## 👨‍💻 Sobre mí
 
-Soy estudiante de Ingeniería en Software. He desarrollado sistemas web con **Java y Spring Boot** y aplicaciones con **React y TypeScript**, tanto en proyectos académicos como en equipo.
+Desarrollo aplicaciones web con **Java y Spring Boot**. Me interesa diseñar APIs REST, modelar bases de datos y conectar esos servicios con interfaces en **React y TypeScript**. He puesto en práctica estas habilidades en proyectos de gestión hotelera, reservas y mensajería en tiempo real.
 
-Me interesa el desarrollo backend y construir aplicaciones completas, desde la base de datos hasta la interfaz.
-
-- ☕ **Backend:** Java, Spring Boot
-- 🎨 **Frontend:** HTML, CSS, JavaScript, TypeScript, React
-- 🗄️ **Bases de datos:** MySQL, PostgreSQL
-- 🐍 **Python**
-- 🌐 **Redes:** Packet Tracer, VLSM, configuración de routers y switches
-- 🗣️ **Idiomas:** español (nativo), inglés intermedio (A2-B1)
+- 🌐 **Redes:** Packet Tracer, VLSM y configuración de routers y switches.
+- 🗣️ **Idiomas:** español nativo e inglés A2–B1.
 
 ---
 
@@ -45,45 +39,52 @@ Me interesa el desarrollo backend y construir aplicaciones completas, desde la b
 
 **Proyecto en equipo | React · TypeScript · Vite** · [Repositorio](https://github.com/alejo-dev-sp19/SmartGym)
 
-Aplicación de bienestar conectada a una API de IA creada por un compañero del equipo. Genera planes alimenticios y rutinas de entrenamiento por semanas, e incluye historial físico, reservas de lugares y de profesionales, panel de control y ajustes.
+Aplicación de bienestar que genera planes alimenticios y rutinas semanales. También permite consultar el historial físico y reservar lugares o citas con profesionales.
 
-**Mi parte:**
+**Mi aporte**
 
-- Módulo de reservas.
-- Registro de lugares y de profesionales, y reservas de profesionales.
-- Rutinas de entrenamiento conectadas a la IA.
-- Diseño de esos módulos y pruebas.
+- Desarrollé el módulo de reservas y el registro de lugares y profesionales.
+- Integré la generación de rutinas con la API de IA desarrollada por un compañero.
+- Diseñé y probé las pantallas de esos módulos.
+
+---
+
+### 🏨 Hotel Paradise · Sistema de gestión hotelera
+
+**Proyecto en equipo | Java · Spring Boot · Thymeleaf · JavaScript · MySQL · PostgreSQL**
+
+Aplicación web para gestionar huéspedes, habitaciones, reservas y pagos, con alertas, notificaciones y perfiles de usuario.
+
+**Mi aporte** · Adapté el sistema de MySQL a PostgreSQL.
 
 ---
 
 ### 🎙️ EchoMe
 
-**Proyecto en equipo | TypeScript** · [Repositorio](https://github.com/DavoR7/EchoMe)
+**Proyecto en equipo | TypeScript · ElevenLabs · Solana Devnet** · [Repositorio](https://github.com/DavoR7/EchoMe)
 
-Plataforma para clonar y conservar la propia voz con IA (ElevenLabs), con un marketplace de tokens de propiedad sobre la voz y pagos en Solana (Devnet).
+Plataforma para clonar y conservar la voz con IA. Incluye un marketplace de tokens asociados a las voces y pagos de prueba en Solana Devnet.
 
-**Mi parte:**
+**Mi aporte**
 
-- Conexión con ElevenLabs y entrenamiento de voz.
-- APIs.
-- Diseño y pantallas.
-- Pruebas.
+- Integré ElevenLabs y trabajé en el flujo de entrenamiento de voz.
+- Colaboré en el desarrollo de APIs, el diseño de pantallas y las pruebas.
 
 ---
 
-### 🏨 Sistema de Gestión Hotelera
+### 💬 Chat en tiempo real
 
-**Proyecto en equipo | Java · Spring Boot · HTML · CSS · JavaScript · MySQL**
+**Práctica de laboratorio | Bun · Express · Socket.IO · Prisma · PostgreSQL · React · Vite · Tailwind CSS** · [Repositorio](https://github.com/alejo-dev-sp19/chat-tiempo-real)
 
-Aplicación web para registrar huéspedes, reservas y pagos, con alertas, notificaciones y perfil de usuario. Además, adapté el sistema de MySQL a PostgreSQL.
+Aplicación de mensajería que combina una API REST y WebSockets. Usa JWT para autenticar usuarios, PostgreSQL para guardar el historial de conversaciones y Socket.IO para entregar mensajes en tiempo real.
 
 ---
 
-### 🧪 Sistema de Gestión para Laboratorio Clínico (v2)
+### 🧪 Sistema de gestión para laboratorio clínico (v2)
 
 **En desarrollo | Java · Spring Boot**
 
-Segunda versión, rediseñada como aplicación web a partir de mi primer sistema de escritorio en Java. Todos los módulos ya funcionan y sigo mejorando el diseño.
+Convertí mi primer sistema de escritorio en Java en una aplicación web con Spring Boot. Los módulos ya funcionan y sigo mejorando el diseño de la interfaz.
 
 ---
 
@@ -91,16 +92,7 @@ Segunda versión, rediseñada como aplicación web a partir de mi primer sistema
 
 **HTML · CSS** · [Repositorio](https://github.com/alejo-dev-sp19/InterfazPagWeb)
 
-Diseño de la interfaz web de un laboratorio clínico (solo frontend).
-
----
-
-### 💬 Chat en tiempo real
-Práctica de laboratorio de mensajería con API REST y WebSockets: autenticación con JWT, conversaciones entre usuarios, historial persistente en PostgreSQL y entrega de mensajes en tiempo real con Socket.IO.
-
-**Tecnologías:** Bun · Express · Socket.IO · Prisma · PostgreSQL · React · Vite · Tailwind CSS
-
-[Ver repositorio](https://github.com/alejo-dev-sp19/chat-tiempo-real)
+Diseño e implementación de la interfaz web de un laboratorio clínico con HTML y CSS.
 
 ---
 
@@ -117,6 +109,6 @@ Práctica de laboratorio de mensajería con API REST y WebSockets: autenticació
 
 ## 🤝 Contacto
 
-Busco oportunidades de desarrollo backend o full stack junior, de preferencia remotas. Si tienes una oferta o quieres colaborar, escríbeme:
+Si tienes una oportunidad junior o quieres conversar sobre un proyecto, puedes escribirme por correo.
 
-📫 jsiavichay16@gmail.com
+📫 [jsiavichay16@gmail.com](mailto:jsiavichay16@gmail.com)
