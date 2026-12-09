@@ -95,6 +95,15 @@ Diseño de la interfaz web de un laboratorio clínico (solo frontend).
 
 ---
 
+### 💬 Chat en tiempo real
+Práctica de laboratorio de mensajería con API REST y WebSockets: autenticación con JWT, conversaciones entre usuarios, historial persistente en PostgreSQL y entrega de mensajes en tiempo real con Socket.IO.
+
+**Tecnologías:** Bun · Express · Socket.IO · Prisma · PostgreSQL · React · Vite · Tailwind CSS
+
+[Ver repositorio](https://github.com/alejo-dev-sp19/chat-tiempo-real)
+
+---
+
 ## 📚 Cursos
 
 | Curso | Institución | Año |
